@@ -1,0 +1,36 @@
+:root {
+  --paper: #f3f7f5;
+  --mist: #e6efec;
+  --petrol: #205b65;
+  --petrol-deep: #0c3038;
+  --ink: #19383e;
+  --ink-soft: #5f7477;
+  --olive: #4a7880;
+  --line: #cbd9d6;
+  --serif: 'Iowan Old Style', 'Baskerville Old Face', 'Times New Roman', serif;
+  --sans: 'Avenir Next', Avenir, 'Segoe UI', sans-serif;
+
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--paper);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+}
+
+::selection {
+  color: var(--paper);
+  background: var(--olive);
+}
