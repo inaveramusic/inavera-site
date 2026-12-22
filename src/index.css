@@ -1,14 +1,14 @@
 :root {
-  --paper: #f3f7f5;
-  --mist: #e6efec;
-  --petrol: #205b65;
-  --petrol-deep: #0c3038;
-  --ink: #19383e;
-  --ink-soft: #5f7477;
-  --olive: #4a7880;
-  --line: #cbd9d6;
+  --paper: #080a0d;
+  --mist: #0b192b;
+  --orange: #d8946c;
+  --black: #000;
+  --ink: #f5f2ec;
+  --ink-soft: #aeb9c4;
+  --blue: #75aaa5;
+  --line: #303b47;
   --serif: 'Iowan Old Style', 'Baskerville Old Face', 'Times New Roman', serif;
-  --sans: 'Avenir Next', Avenir, 'Segoe UI', sans-serif;
+  --sans: 'Arial', 'Helvetica Neue', sans-serif;
 
   font-family: var(--sans);
   color: var(--ink);
@@ -32,5 +32,5 @@ body {
 
 ::selection {
   color: var(--paper);
-  background: var(--olive);
+  background: var(--blue);
 }
