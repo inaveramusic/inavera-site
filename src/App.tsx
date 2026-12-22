@@ -14,7 +14,7 @@ const copy = {
     navLabel: 'Navigation principale',
     contact: 'Contact',
     genre: 'Melodic house / Progressive',
-    heroTitle: <>Les émotions<br />en <em>mouvement.</em></>,
+    heroTitle: <>Les émotions<br />en <em>deconne.</em></>,
     heroDescription: 'Producteur de melodic house et progressive.',
     listen: 'Écouter sur SoundCloud',
     discover: 'Explorer l’univers',
